@@ -1,0 +1,118 @@
+<!-- Deklarasi tipe dokumen HTML5 -->
+<!DOCTYPE html>
+<!-- Tag root dengan atribut lang="id" untuk bahasa Indonesia -->
+<html lang="id">
+<head>
+    <!-- Mengatur encoding karakter ke UTF-8 agar support karakter khusus -->
+    <meta charset="UTF-8">
+    <!-- Setting viewport untuk responsif di perangkat mobile -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Judul halaman yang tampil di browser tab -->
+    <title>Portal Resmi Dinas Komunikasi dan Informatika</title>
+    <!-- Link file CSS eksternal untuk styling halaman -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header dengan class untuk styling bagian atas halaman -->
+    <header class="header-instansi">
+        <!-- Div untuk area logo dan judul dengan class untuk styling -->
+        <div class="logo-area">
+            <!-- Heading h1 untuk judul utama halaman -->
+            <h1>Dinas Komunikasi dan Informatika</h1>
+            <!-- Paragraph untuk tagline/motto dinas -->
+            <p>Pemerintah Daerah - Melayani dengan Transparan dan Akuntabel</p>
+        </div>
+        <!-- Navigasi menu halaman -->
+        <nav>
+            <!-- List tidak terurut untuk menu navigation -->
+            <ul>
+                <!-- Item menu 1 dengan link href="#" (belum ada halaman tujuan) -->
+                <li><a href="#">Beranda</a></li>
+                <!-- Item menu 2 untuk profil -->
+                <li><a href="#">Profil Dinas</a></li>
+                <!-- Item menu 3 untuk layanan -->
+                <li><a href="#">Layanan Publik</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Konten utama halaman dengan class container untuk layout -->
+    <main class="container">
+        <!-- Bagian introduksi dengan class intro-section untuk styling -->
+        <section class="intro-section">
+            <!-- Heading h2 untuk judul bagian intro -->
+            <h2>Portal Layanan Pengaduan Masyarakat</h2>
+         !-- Div dengan class layout-grid untuk layout 2 kolom -->
+        <div class="layout-grid">
+            <!-- Bagian form dengan class form-section untuk styling -->
+            <section class="form-section">
+                <!-- Heading h3 untuk judul form -->
+                <h3>Buat Tiket Pengaduan Baru</h3>
+                <!-- Form dengan id "form-pengaduan" untuk dihubungkan ke JavaScript -->
+                <form id="form-pengaduan">
+                    <!-- Grup input untuk nama pelapor -->
+                    <div class="input-group">
+                        <!-- Label untuk input nama, atribut for menghubung ke id input -->
+                        <label for="namaPelapor">Nama Lengkap Pelapor:</label>
+                        <!-- Input teks dengan id "namaPelapor", placeholder, dan required (wajib diisi) -->
+                        <input type="text" id="namaPelapor" placeholder="Sesuai KTP" required>
+                    </div>
+                    <!-- Grup input untuk kategori laporan -->
+                    <div class="input-group">
+                        <!-- Label untuk dropdown kategori -->
+                        <label for="kategori">Kategori Laporan:</label>
+                        <!-- Select dropdown dengan id "kategori" dan required (wajib pilih) -->
+                        <select id="kategori" required>
+                            <!-- Option default dengan value kosong -->
+                            <option value="">-- Pilih Kategori --</option>
+                            <!-- Option 1 untuk kategori infrastruktur -->
+                            <option value="Infrastruktur Jaringan">Infrastruktur Jaringan</option>
+                            <!-- Option 2 untuk kategori website -->
+                            <option value="Layanan Website Desa">Layanan Website Desa</option>
+                            <!-- Option 3 untuk kategori keamanan -->
+                            <option value="Keamanan Informasi">Keamanan Informasi</option>
+                            <!-- Option 4 untuk kategori lain -->
+                            <option value="Lainnya">Lainnya</option>
+             !-- Bagian daftar tiket dengan class ticket-section untuk styling -->
+            <section class="ticket-section">
+                <!-- Heading h3 untuk judul daftar tiket -->
+                <h3>Daftar Tiket Masuk</h3>
+                <!-- Div dengan id "daftar-tiket" tempat tiket-tiket baru akan ditambahkan via JavaScript -->
+                <div id="daftar-tiket">
+                    <!-- Paragraph dengan class empty-state tampil saat belum ada laporan -->
+                    <p class="empty-state">Belum ada laporan yang masuk hari ini.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer halaman untuk informasi copyright -->
+    <footer class="footer-instansi">
+        <!-- Paragraph dengan teks copyright dan hak cipta -->
+        <p>&copy; 2026 Pemerintah Daerah - Hak Cipta Dilindungi Undang-Undang.</p>
+    </footer>
+
+    <!-- Link file JavaScript eksternal untuk menangani event form -->                        <label for="deskripsi">Deskripsi Laporan:</label>
+                        <textarea id="deskripsi" rows="4" placeholder="Jelaskan detail permasalahan..." required></textarea>
+                    </div>
+                    <button type="submit" id="btn-kirim">Kirim Laporan</button>
+                    <p id="notifikasi" class="hidden">Pesan notifikasi di sini</p>
+                </form>
+            </section>
+
+            <section class="ticket-section">
+                <h3>Daftar Tiket Masuk</h3>
+                <div id="daftar-tiket">
+                    <p class="empty-state">Belum ada laporan yang masuk hari ini.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer-instansi">
+        <p>&copy; 2026 Pemerintah Daerah - Hak Cipta Dilindungi Undang-Undang.</p>
+    </footer>
+
+    <script src="instansi.js"></script>
+</body>
+</html>

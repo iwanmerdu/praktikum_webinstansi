@@ -1,0 +1,302 @@
+/* RESET STYLE GLOBAL */
+/* Universal selector (*) untuk mengatur semua elemen */
+* { 
+    /* Membuat padding/border tidak menambah ukuran elemen */
+    box-sizing: border-box; 
+    /* Menghapus margin default dari semua elemen */
+    margin: 0; 
+    /* Menghapus padding default dari semua elemen */
+    padding: 0; 
+    /* Mengatur font family untuk semua elemen */
+    font-family: 'Segoe UI', Tahoma, sans-serif; 
+}
+
+/* STYLING BODY */
+/* Selector body untuk mengatur style halaman utama */
+body { 
+    /* Warna background halaman */
+    background-color: #f5f6fa; 
+    /* Warna teks default */
+    color: #2f3640; 
+    /* Tinggi baris untuk keterbacaan teks */
+    line-height: 1.6; 
+}
+
+/* HEADER & NAVIGASI */
+/* Selector class .header-instansi untuk header bagian atas */
+.header-instansi { 
+    /* Warna background header */
+    background-color: #192a56; 
+    /* Warna teks putih */
+    color: white; 
+    /* Jarak dalam elemen ke konten (padding) */
+    padding: 25px 20px; 
+    /* Mengatur elemen anak horizontal dengan space between */
+    display: flex; 
+    /* Membagi ruang sama rata antar elemen anak */
+    justify-content: space-between; 
+    /* Menyelaraskan elemen anak ke vertikal center */
+    align-items: center; 
+    /* Elemen anak bisa pindah baris jika tidak cukup ruang */
+    flex-wrap: wrap; 
+}
+
+/* Selector class .logo-area h1 untuk heading h1 dalam logo area */
+.logo-area h1 { 
+    /* Ukuran font judul */
+    font-size: 22px; 
+    /* Jarak bawah heading */
+    margin-bottom: 5px; 
+}
+
+/* Selector class .logo-area p untuk paragraph dalam logo area */
+.logo-area p { 
+    /* Ukuran font tagline lebih kecil */
+    font-size: 14px; 
+    /* Warna teks tagline lebih terang (abu-abu) */
+    color: #dcdde1; 
+}
+
+/* Selector nav ul untuk list menu navigasi */
+nav ul { 
+    /* Menghapus bullet point dari list */
+    list-style: none; 
+    /* Mengatur menu horizontal dengan flexbox */
+    display: flex; 
+    /* Jarak antar menu item */
+    gap: 20px; 
+}
+
+/* Selector nav ul li a untuk link dalam menu navigation */
+nav ul li a { 
+    /* Warna teks link putih */
+    color: white; 
+    /* Menghapus underline bawaan link */
+    text-decoration: none; 
+    /* Membuat teks lebih tebal */
+    font-weight: 500; 
+    /* Mengubah teks semua jadi uppercase (BESAR) */
+    text-transform: uppercase; 
+    /* Ukuran font menu */
+    font-size: 13px; 
+}
+
+/* Pseudo-class :hover untuk efek saat mouse hover */
+nav ul li a:hover { 
+    /* Warna link berubah jadi kuning saat di-hover */
+    color: #fbc531; 
+}
+
+/* LAYOUT UTAMA */
+/* Class .container untuk membungkus konten utama */
+.container { 
+    /* Lebar maksimal konten agar tidak terlalu lebar */
+    max-width: 1200px; 
+    /* Menengahkan container dengan margin otomatis */
+    margin: 30px auto; 
+    /* Jarak dalam dari kiri-kanan */
+    padding: 0 20px; 
+}
+
+/* Class .intro-section untuk bagian pengenalan */
+.intro-section { 
+    /* Menempatkan teks ke tengah secara horizontal */
+    text-align: center; 
+    /* Jarak bawah bagian ini */
+    margin-bottom: 30px; 
+    /* Background warna putih */
+    background: white; 
+    /* Jarak dalam elemen */
+    padding: 20px; 
+    /* Sudut elemen melengkung */
+    border-radius: 8px; 
+    /* Bayangan elemen untuk efek kedalaman */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05); 
+    /* Garis tebal di atas elemen berwarna kuning */
+    border-top: 4px solid #fbc531; 
+}
+
+/* Class .layout-grid untuk membuat layout 2 kolom */
+.layout-grid { 
+    /* Mengatur elemen anak jadi 2 kolom */
+    display: flex; 
+    /* Jarak antar kolom */
+    gap: 30px; 
+    /* Kolom bisa pindah baris di layar kecil */
+    flex-wrap: wrap; 
+}
+
+/* Class .form-section dan .ticket-section untuk kedua bagian utama */
+.form-section, .ticket-section { 
+    /* Background putih */
+    background: white; 
+    /* Jarak dalam elemen */
+    padding: 25px; 
+    /* Sudut melengkung */
+    border-radius: 8px; 
+    /* Lebar kolom akan fleksibel dan sama */
+    flex: 1; 
+    /* Lebar minimum agar tidak terlalu sempit */
+    min-width: 350px; 
+    /* Bayangan elemen */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05); 
+}
+
+/* FORM STYLING */
+/* Class .input-group untuk membungkus setiap input field */
+.input-group { 
+    /* Jarak bawah setiap input group */
+    margin-bottom: 15px; 
+}
+
+/* Tag label untuk label input */
+label { 
+    /* Elemen label menjadi block (penuhi lebar penuh) */
+    display: block; 
+    /* Membuat teks label tebal */
+    font-weight: bold; 
+    /* Jarak bawah label dari input field */
+    margin-bottom: 8px; 
+    /* Ukuran font label */
+    font-size: 14px; 
+    /* Warna teks label biru gelap */
+    color: #192a56; 
+}
+
+/* Tag input, select, textarea untuk semua field input */
+input, select, textarea { 
+    /* Lebar penuh sesuai parent */
+    width: 100%; 
+    /* Jarak dalam field input */
+    padding: 12px; 
+    /* Border field input */
+    border: 1px solid #dcdde1; 
+    /* Sudut border melengkung */
+    border-radius: 4px; 
+    /* Background field input sedikit abu-abu */
+    background-color: #fbfbfb; 
+}
+
+/* Pseudo-class :focus untuk saat field aktif/diklik */
+input:focus, select:focus, textarea:focus { 
+    /* Border berubah jadi biru gelap saat focus */
+    border-color: #192a56; 
+    /* Menghapus outline bawaan browser saat focus */
+    outline: none; 
+}
+
+/* Tag button untuk tombol submit */
+button { 
+    /* Lebar penuh */
+    width: 100%; 
+    /* Jarak dalam tombol */
+    padding: 14px; 
+    /* Background tombol biru gelap */
+    background-color: #192a56; 
+    /* Teks tombol putih */
+    color: white; 
+    /* Menghapus border bawaan */
+    border: none; 
+    /* Sudut tombol melengkung */
+    border-radius: 4px; 
+    /* Membuat teks tebal */
+    font-weight: bold; 
+    /* Mengubah cursor jadi pointer saat hover */
+    cursor: pointer; 
+    /* Transisi smooth untuk efek hover */
+    transition: 0.3s; 
+}
+
+/* Pseudo-class :hover untuk efek saat mouse hover tombol */
+button:hover { 
+    /* Background berubah jadi biru lebih gelap saat hover */
+    background-color: #273c75; 
+}
+
+/* STATUS & KARTU TIKET */
+/* Class .hidden untuk menyembunyikan elemen */
+.hidden { 
+    /* Display none untuk menyembunyikan elemen */
+    display: none; 
+}
+
+/* Class .notif-error untuk pesan error */
+.notif-error { 
+    /* Warna teks merah untuk error */
+    color: #c23616; 
+    /* Jarak atas pesan error */
+    margin-top: 10px; 
+    /* Ukuran font pesan error */
+    font-size: 14px; 
+    /* Membuat teks tebal */
+    font-weight: bold; 
+}
+
+/* Class .empty-state untuk pesan saat belum ada data */
+.empty-state { 
+    /* Menempatkan teks ke tengah */
+    text-align: center; 
+    /* Warna teks abu-abu */
+    color: #7f8fa6; 
+    /* Membuat teks miring */
+    font-style: italic; 
+    /* Jarak atas pesan empty state */
+    margin-top: 20px; 
+}
+
+/* Class .kartu-tiket untuk styling kartu tiket laporan */
+.kartu-tiket { 
+    /* Garis tebal di sebelah kiri kartu berwarna biru */
+    border-left: 5px solid #192a56; 
+    /* Background kartu abu-abu terang */
+    background: #f5f6fa; 
+    /* Jarak dalam kartu */
+    padding: 15px; 
+    /* Jarak bawah kartu */
+    margin-bottom: 15px; 
+    /* Sudut kartu melengkung */
+    border-radius: 4px; 
+}
+
+/* Class .kartu-tiket h4 untuk heading dalam kartu tiket */
+.kartu-tiket h4 { 
+    /* Warna teks heading biru gelap */
+    color: #192a56; 
+    /* Jarak bawah heading */
+    margin-bottom: 5px; 
+}
+
+/* Class .kategori-badge untuk badge kategori dalam tiket */
+.kartu-tiket .kategori-badge { 
+    /* Membuat badge jadi inline-block (bisa diberi padding) */
+    display: inline-block; 
+    /* Background badge abu-abu */
+    background: #dcdde1; 
+    /* Warna teks badge */
+    color: #2f3640; 
+    /* Jarak dalam badge */
+    padding: 3px 8px; 
+    /* Sudut badge lebih bulat (capsule shape) */
+    border-radius: 12px; 
+    /* Ukuran font badge kecil */
+    font-size: 12px; 
+    /* Jarak bawah badge */
+    margin-bottom: 10px; 
+}
+
+/* FOOTER */
+/* Class .footer-instansi untuk styling footer */
+.footer-instansi { 
+    /* Background footer warna gelap */
+    background-color: #2f3640; 
+    /* Teks footer putih */
+    color: white; 
+    /* Menempatkan teks ke tengah */
+    text-align: center; 
+    /* Jarak dalam footer */
+    padding: 15px; 
+    /* Jarak atas footer dari konten utama */
+    margin-top: 40px; 
+    /* Ukuran font footer */
+    font-size: 14px; 
+}
