@@ -1,12 +1,12 @@
 // Mengambil elemen form dengan id "form-pengaduan" dari HTML
-const formPengaduan = document.getElementById('form-pengaduan');
+const formPengaduan = document.getElementById('form-pengaduanwarga');
 // Mengambil elemen div dengan id "daftar-tiket" tempat tiket akan ditampilkan
 const daftarTiket = document.getElementById('daftar-tiket');
 // Mengambil elemen paragraph dengan id "notifikasi" untuk menampilkan pesan
-const notifikasi = document.getElementById('notifikasi');
+const notifikasi = document.getElementById('notifikasiPesan');
 
 // Menambahkan event listener pada form untuk menangani saat form disubmit
-formPengaduan.addEventListener('submit', function(e) {
+formPengaduanwarga.addEventListener('submit', function(e) {
     // Mencegah halaman reload/refresh saat form disubmit
     e.preventDefault();
 
